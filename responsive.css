@@ -1,0 +1,64 @@
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 20px;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        background: #1f1f1f;
+        position: absolute;
+        top: 70px;
+        right: 0;
+        width: 220px;
+        padding: 20px;
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+    .hamburger {
+        display: block;
+        font-size: 26px;
+        color: white;
+        cursor: pointer;
+    }
+
+    .stats {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .breadcrumb {
+        padding: 12px 20px;
+        font-size: 12px;
+        margin-top: 20px;
+    }
+
+    .page-section {
+        padding: 40px 20px;
+    }
+
+    .page-section h2 {
+        font-size: 24px;
+    }
+
+    .horizontal-content p {
+        flex: 1 1 100%;
+        min-width: auto;
+    }
+
+    .horizontal-list {
+        grid-template-columns: 1fr;
+    }
+
+    footer .footer-content {
+        grid-template-columns: 1fr;
+    }
+
+    .section-divider {
+        margin: 30px 0;
+    }
+}
