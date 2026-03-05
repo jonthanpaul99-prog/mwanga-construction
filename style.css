@@ -9,6 +9,11 @@ body {
     background-color: #f8f9fa;
     color: #333;
     line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 200px;
+    /* Space for fixed footer */
 }
 
 /* Breadcrumb Navigation */
@@ -409,7 +414,9 @@ footer {
     background: #1f1f1f;
     color: white;
     padding: 50px 60px;
-    margin-top: 60px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
     border-top: 3px solid #f4b400;
 }
 
@@ -418,36 +425,51 @@ footer .footer-content {
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     gap: 30px;
     margin-bottom: 30px;
+    align-items: end;
 }
 
-footer h4 {
+.footer-logo .logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.footer-logo .logo a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-nav h4,
+.footer-social h4 {
     color: #f4b400;
     margin-bottom: 15px;
     font-size: 16px;
 }
 
-footer ul {
+.footer-nav ul,
+.footer-social ul {
     list-style: none;
 }
 
-footer ul li {
+.footer-nav ul li,
+.footer-social ul li {
     margin-bottom: 8px;
 }
 
-footer ul li a {
+.footer-nav ul li a,
+.footer-social ul li a {
     color: #ccc;
     text-decoration: none;
     transition: 0.3s ease;
 }
 
-footer ul li a:hover {
+.footer-nav ul li a:hover,
+.footer-social ul li a:hover {
     color: #f4b400;
 }
 
-footer .footer-bottom {
-    text-align: center;
-    padding-top: 20px;
-    border-top: 1px solid #444;
-    font-size: 13px;
+.footer-copyright p {
     color: #999;
+    font-size: 13px;
+    text-align: center;
 }

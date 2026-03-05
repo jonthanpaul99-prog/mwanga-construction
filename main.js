@@ -24,4 +24,12 @@ setInterval(() => {
     testimonials[index].classList.add('active-testimonial');
 }, 5000);
 
+// Hamburger menu toggle
+const hamburger = document.querySelector('.hamburger');
+const navLinks = document.querySelector('.nav-links');
+
+hamburger.addEventListener('click', () => {
+    navLinks.classList.toggle('show');
+});
+
 
